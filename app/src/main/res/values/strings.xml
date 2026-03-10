@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Rani Car Log</string>
+    <string name="title_home">Log Drive</string>
+    <string name="title_dashboard">History</string>
+    <string name="title_notifications">Summary</string>
+    <string name="title_summary">Drive Summary</string>
+    <string name="log_drive_title">Log a Drive</string>
+    <string name="hint_date">Date &amp; Time</string>
+    <string name="hint_distance">Distance Traveled</string>
+    <string name="hint_passengers">Passenger Name (optional)</string>
+    <string name="hint_notes">Notes (optional)</string>
+    <string name="btn_save_drive">Save Drive</string>
+    <string name="btn_clear">Clear</string>
+    <string name="no_drives">No drives logged yet.\nTap \"Log Drive\" to add your first drive!</string>
+    <string name="title_passengers">Passengers</string>
+    <string name="no_passengers">No passengers recorded yet.\nSave a drive with a passenger name to see them here.</string>
+    <string name="no_passenger_trips">No trips found for this passenger.</string>
+</resources>
